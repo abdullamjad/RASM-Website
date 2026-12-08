@@ -1,0 +1,6 @@
+{
+  "name": "RASM — رسم | Boutique Event Curation",
+  "description": "Boutique event management and styling in Lahore, Pakistan. Curating intimate birthday celebrations, bridal showers, dholki nights, office launches, and private dinners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
